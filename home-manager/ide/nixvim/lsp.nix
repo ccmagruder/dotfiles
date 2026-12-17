@@ -13,7 +13,13 @@
           };
         };
       };
-      basedpyright.enable = true;
+      basedpyright = {
+        enable = true;
+        settings.python.analysis = {
+          typeCheckingMode = "strict";
+          ignoreExternal = true;
+        };
+      };
       jsonls.enable = true;
       clangd = {
         enable = true;
